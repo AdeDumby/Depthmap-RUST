@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<title>Hello</title>
+<form method="post">
+  <input name="name" placeholder="Your name">
+  <button>Greet</button>
+</form>
+{{#if form.name}}<p>Hello, {{form.name}}!</p>{{/if}}
